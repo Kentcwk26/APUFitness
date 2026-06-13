@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "358906763959",
+    "firebase_url": "https://apufitness-9bbab-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "apufitness-9bbab",
+    "storage_bucket": "apufitness-9bbab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358906763959:android:6829cf86ba1b874a9b0b32",
+        "android_client_info": {
+          "package_name": "com.example.apuFitness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358906763959-au83ptduaaf64v302cocg9aldmlfcgf5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.apuFitness",
+            "certificate_hash": "e2af873606bcbfa47017d15d8a0d4fcfe6cc0135"
+          }
+        },
+        {
+          "client_id": "358906763959-tpi99ona7vbjhr65dhph7faqlniskvgh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.apuFitness",
+            "certificate_hash": "e837cdf0ea0763024ad3d320be4d346348047410"
+          }
+        },
+        {
+          "client_id": "358906763959-n1cq3328nviomvvbs7bf9u2s875ngusi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFBkMp8xb2rqaH0c6dc2vG0GekO-NLAHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358906763959-n1cq3328nviomvvbs7bf9u2s875ngusi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
