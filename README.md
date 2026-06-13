@@ -8,31 +8,31 @@ The application is built using Kotlin and Jetpack Compose, leveraging cloud-base
 
 ## Features
 
-- User Authentication
+a) User Authentication
 
 * Firebase Authentication integration
 * Secure login and account management
 * Student profile identification
 
-- Workout Management
+b) Workout Management
 
 * Browse available exercises
 * Filter exercises by category and target muscle groups
 * View workout recommendations
 * Track completed workouts
 
-- Workout History
+c) Workout History
 
 * Record completed workout sessions
 * View historical workout activities
 * Store workout-related data for future reference
 
-- User Profile
+d) User Profile
 
 * Manage personal information
 * View fitness-related account details
 
-- FAQ & Help
+e) FAQ & Help
 
 * Built-in FAQ section
 * Guidance for common application usage scenarios
@@ -133,15 +133,15 @@ Key libraries used in the project:
 
 2. Installation
 
-a) Clone the repository
+(a) Clone the repository
 
 ```bash
 git clone https://github.com/your-username/APUFitness.git
 ```
 
-b) Open the project in Android Studio
+(b) Open the project in Android Studio
 
-c) Configure Firebase
+(c) Configure Firebase
 
 * Create a Firebase project
 * Enable Authentication
@@ -153,9 +153,9 @@ c) Configure Firebase
 app/google-services.json
 ```
 
-d) Sync Gradle
+(d) Sync Gradle
 
-e) Build and run the application
+(e) Build and run the application
 
 ---
 
