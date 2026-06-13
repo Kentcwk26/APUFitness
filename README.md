@@ -8,31 +8,31 @@ The application is built using Kotlin and Jetpack Compose, leveraging cloud-base
 
 ## Features
 
-i. User Authentication
+- User Authentication
 
 * Firebase Authentication integration
 * Secure login and account management
 * Student profile identification
 
-ii. Workout Management
+- Workout Management
 
 * Browse available exercises
 * Filter exercises by category and target muscle groups
 * View workout recommendations
 * Track completed workouts
 
-iii. Workout History
+- Workout History
 
 * Record completed workout sessions
 * View historical workout activities
 * Store workout-related data for future reference
 
-iv. User Profile
+- User Profile
 
 * Manage personal information
 * View fitness-related account details
 
-v. FAQ & Help
+- FAQ & Help
 
 * Built-in FAQ section
 * Guidance for common application usage scenarios
